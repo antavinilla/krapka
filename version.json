@@ -1,9 +1,9 @@
 {
- "code": 80,
- "name": "0.80",
- "file": "Krapka_0.80.apk",
+ "code": 81,
+ "name": "0.81",
+ "file": "Krapka_0.81.apk",
  "size": 497376,
- "sha256": "93f4f294a66cb1c4d716c99d124781c6cdc4f7d2e0c0871e5a53cb572f15b4b8",
- "what": "Відео лагодиться лише в плеєрі: коли воно вже грало на весь екран і зависло. У каталозі Крапка більше не втручається.",
- "sig": "fhDrJebL6BzS22fQd/nDJltxIAJvYLYv67Yc4390Sl9+4/7tB9QryREDSQWlNTtN7/vjQm5y80BibQhMhjDYRE/ag/f/cds4VyuWSnDFXXlGDC51IBiXiH0ddWFLgHjhwYGs6II5wyh4d0obt8uhhPr6XkkfMQmwbwIm0DnFmTKXIvA8Mh+1dn87jaYvKvPx5/sH98Jt5BZRXIEk5eFIbCEzNaYTLj8sPJMIMmriRj5W1wBC6ucFTPlzvDLA1mTUDSo+UK4vYXwpTSX8zRsDubYo3laU/vT7ZXyFd36Pqo3VeZslILJJr8SSUZmq+mhEWL3Sa+3K4W0jbODGmxuTpA=="
+ "sha256": "e1372bfd42d08510d5cce7ad229933c66003bfdabf72ad0e587829d51cb32ae1",
+ "what": "Крапка рідше дивиться на екран і менше навантажує планшет. Скільки забирає, видно в меню: «Без реклами», «Перевірити».",
+ "sig": "P0MsbAabDzAJWO0Cgc8KAh2czWNylrnVnFCSgHVxNmrSzBRW5+ZmkoVLTKeV6U3zNztOk5LmOatVkWsfv0qZ9AMSYic8YfwZvsUDRTd/oZwFIFrOxfvFBcA4mJ4vHK3SUQ6d9/J1ZdxdLwyztChHZAZtHuolXxt7mBPJet5iMMM9BThSQvuSGMDylOp1zULdobbOR4EI98/83QIIaUWyjdSysyOL1UbC9Kk31SWrqAuaDNZUzLqJcuUyT+t3Y/PtTwwKwMfL+gm5eeEJ8Ecn2Fnh0321pX6QffoI43aBYHMX4IusCp0ADJbxHsAs5ToEn2KNV1zL6FZ22hcePleZiw=="
 }
