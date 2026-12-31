@@ -1,9 +1,9 @@
 {
- "code": 74,
- "name": "0.74",
- "file": "Krapka_0.74.apk",
- "size": 485088,
- "sha256": "6b520d056d2f208f29e27dad902126b20a09420f3656a02bb9d3acb5ffe05810",
- "what": "Лагодження відео, що зависає: меню, «Без реклами», «Якщо відео гальмує». Оновлення тепер пишуть причину, якщо щось не вийшло.",
- "sig": "UlsvTUANCsUPhMV80rdl4IY5dKHuBtecJGZk66rjrugRSMkB/QNAmtp9ETmi0pQUAPRcMccqoWLEDI2w0R+AOwRkTmLQgNJo2ehOjnHsUx4/VnTseTnHPqdIsqdBRB0nW3S1luZqEXVbxAI69R/cRaZ2w7GQXGFhTjU7Q1VPbbOLm7onnDFJJWb9WwIlDIhj8Xm51mM1aLlaX6zh1B+97/3eQdYGncaQcLcVR79pz8Gv9ClJlw6Ad3sXFHluBf1XvEMYtE10kjmPWtYBepAKEny55OQi182qEpJ6t1Itngt/5+1FvloT6TykB+c2u/6Jz8L0PYCbtvaAyMAGv1SHXg=="
+ "code": 75,
+ "name": "0.75",
+ "file": "Krapka_0.75.apk",
+ "size": 489184,
+ "sha256": "4309de16e566f5c18289c1173527ffb14fb65569de90ebd8969de60b0d7a517a",
+ "what": "Оновлення тепер ставляться самі. Вимкнути можна в меню, «Оновлення».",
+ "sig": "V43I70Wh+cpJYgrfWsQQ2OkUtPmPJ29kt/JyMIyeKLNfpvQ7jm4n9CyF6rmoQ5PzsjeGLTz8zJhe1DZwjssah3v+Ujt2IV1ErVe9iRZ4yHhvjvqoc1GfI5Ekyu/CPunqqt7W1TuC7EnkRp7E3pDqdSfe4jVo5cpbdYKvdVdQPU1qC2C/CVcPk+tq+p4aR64x/cEirPjiwJPLX8gYYf/Y2esVGq59IIQtZzYLaNPGknI6la1wx1sIrHAd7evQnPsaK+d/YSYdzqFl8jSf4YQr2/qgREg+iBUjtuORcrfAJj+Xz4YkDW8rO/TPWsyoFPm4Mj4yE1XxeZ3G47F22nwZbg=="
 }
