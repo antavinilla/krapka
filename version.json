@@ -1,9 +1,9 @@
 {
- "code": 75,
- "name": "0.75",
- "file": "Krapka_0.75.apk",
+ "code": 76,
+ "name": "0.76",
+ "file": "Krapka_0.76.apk",
  "size": 489184,
- "sha256": "4309de16e566f5c18289c1173527ffb14fb65569de90ebd8969de60b0d7a517a",
- "what": "Оновлення тепер ставляться самі. Вимкнути можна в меню, «Оновлення».",
- "sig": "V43I70Wh+cpJYgrfWsQQ2OkUtPmPJ29kt/JyMIyeKLNfpvQ7jm4n9CyF6rmoQ5PzsjeGLTz8zJhe1DZwjssah3v+Ujt2IV1ErVe9iRZ4yHhvjvqoc1GfI5Ekyu/CPunqqt7W1TuC7EnkRp7E3pDqdSfe4jVo5cpbdYKvdVdQPU1qC2C/CVcPk+tq+p4aR64x/cEirPjiwJPLX8gYYf/Y2esVGq59IIQtZzYLaNPGknI6la1wx1sIrHAd7evQnPsaK+d/YSYdzqFl8jSf4YQr2/qgREg+iBUjtuORcrfAJj+Xz4YkDW8rO/TPWsyoFPm4Mj4yE1XxeZ3G47F22nwZbg=="
+ "sha256": "dbdae045a15bda7d6a2d8dce3b2475cac598a55cceb62c989ba68dac4e558851",
+ "what": "Оновлення більше не застрягають на Xiaomi: якщо тихо не вийшло, відкриється вікно встановлення.",
+ "sig": "OvgDxn1PsI0BCwule3we4wJ9ZTzg+6cUoPBLhNI7CfTmGc3rZofxibPjzRgtZSnEfHUIJ7k4LLOKa4Wk1gSO9iRd7wBBlwjmPbN4dy6/1zuZKpsF9nKomLE4RCGOQlNl1WJl9WHAk37GYUfMDdhv2Rg3LL1ArYTuX6yD9DAGltLmhmEJJnSYzkmqoaLukIzzSPfPBEx6tuc1UpWn7RiRqIFtgv1ErPz0aDhcNbSxx4JoodWJs+v4vj3PuksIltTM71qOszv3hTuHkq0sHEIm5jfmZDwGNPau1RZ1Krj+dP2WWxNwOw5ri1YFKwnGBP6KUQWKB927Qx5CmHv38nYJeg=="
 }
