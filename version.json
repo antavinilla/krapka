@@ -1,9 +1,9 @@
 {
- "code": 78,
- "name": "0.78",
- "file": "Krapka_0.78.apk",
- "size": 489184,
- "sha256": "1733b71278480f9cb74ab703c31b70ef00d034269973abe374775ad68f0c5a2c",
- "what": "Нові версії тепер помічаються одразу.",
- "sig": "XS0h5MP/+jQTchziicazKM1q0yows/UDlkFaKKlC6dbeMwN5eYw1fCQnDEFWev5QGEhJRg+wboL4N2hiuCosDY4BucEFO6kJSP68VYenQYhk0fd4tbvAC8cgc+emJBFbZoJyiHgxcHtcjReowwhHXHKLRPB5jrSz2zuLIwXZdevpXOvUiUjFJ2339jT2zOw/IWWvnvkqIc6NnKUYWUI8aPxY0dqvsIj480gU5T8EiX8YoMiuDKl1flbkLmd4Nqr5nkvHavYpJlJA7Tiafg0oRScakYDTzN6QYVTKXVJQ3JmCkV2K8RwpvboTqEXoV0J2Zw0Zy5pMms3Tr1/bEjgg2Q=="
+ "code": 79,
+ "name": "0.79",
+ "file": "Krapka_0.79.apk",
+ "size": 493280,
+ "sha256": "fe50193978e2ec1be28c40c525e5fb0e8bba4fa53a7b5d38c9cedc70e0557abf",
+ "what": "Кнопка повороту екрана в кутку, як на телефоні. Прибирання старих файлів Крапки: меню, «Оновлення».",
+ "sig": "OeAOu3+DJzRLSWHbETKDXecA27hPJbBsytJz7d+sasryXUDy+HdOi01ykIs6Rig3Sh1z1v0fZ/tsYuQyk6GrSeVjTjhYtK2ZUGU9gyNWi2CEJnVRiq2Lsb3VGWei277j1x+pXkj3JstvnCCpY/cywUSKR6QwwGiUrg/i2hwmfSH9Vyn8/gvStwxBNhJrBLIKSB2uEOqvlIkDsS8YaUzHmTSVsB7zdwX+w9JOHEbzApPgkJtGCeDt6vO7u6eMB2KkLzX4vZaEtWTN4rCK9xJyLdn3mdnzLwo/jYBEsTZ2kF19gNa16K8mncpd5CueRJRrl1tvaWi10R3+FfZyS2vjPg=="
 }
