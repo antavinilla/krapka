@@ -1,9 +1,9 @@
 {
- "code": 72,
- "name": "0.72",
- "file": "Krapka_0.72.apk",
+ "code": 73,
+ "name": "0.73",
+ "file": "Krapka_0.73.apk",
  "size": 485088,
- "sha256": "0d8cff26433722754b6a773a56c8067256e9b81992706328037009b6dd94a57c",
+ "sha256": "abe63dbd3c73a02f5144f3bf704e4477e8d83bdd6c0a213dd3d2ea3f38b14145",
  "what": "Якщо відео зависає, Крапка перевіряє інтернет і шукає для нього швидший сервер. Меню, «Без реклами», «Якщо відео гальмує».",
- "sig": "BV2QsNHk+m1nmC6fx1FKWHpu7hA8yeP2Mr+tF7aJKUHkktvGcnYWWoMLZ7A3MSXqsrgeoxxJWdRUenmf/7G/NV1E+1stjsIM2NYCxnwfvWbdmvdkN9+3DAyCd1ZabN2T1CDO+ow+y+OR5kMMHtQFFal/KHL8ctAC88+RuGwpFQvk1g6maoQbIxCHohdV1oePkDnuYfyF924eFVfQLkAVuVbVl7VSHu6NRO+lAthNn4E+WkdEvOPR91SpbjJ8GkmULtpcII6y7TPIZZ5X21ABBMF1yh4YWSvl1QEeZ4gBFoK/HZsC2jZuAWaEFZf2bnHkIxLTRLFj9MgmiGbfBiE30A=="
+ "sig": "lY9mDcp5TM5ewo6mnmVYFj4FFOYNsnLt7mfXfxbu7pfBL0R/vHuH6NwuzUp5bw/RYlAayEhUxDGwKv8zEgs6bzgThxwhat4nEeTmV44p3zAPKkJm1y8j8Gm5QNLbfgAs86bRWRSbCSHLlJfCCHZ22v5GSMc1vFUBE0UHnI9Ene+AMEMoQo6DB2TrYlOj/EMZVlcOBgktdbj/icmwCH8z8WL6k6MlhhJSnoTxqNFOrh3q7ong0FW/w2mVgZwscvFTwYlzkxlekWLcTE8Di9UxwMnyzyEA9vTser7223+TYPVgkh3EMzEpFWM6XBV+JJ4EaDSbIdOPW1V15Xekw8++7w=="
 }
