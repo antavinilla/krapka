@@ -1,9 +1,9 @@
 {
- "code": 73,
- "name": "0.73",
- "file": "Krapka_0.73.apk",
+ "code": 74,
+ "name": "0.74",
+ "file": "Krapka_0.74.apk",
  "size": 485088,
- "sha256": "abe63dbd3c73a02f5144f3bf704e4477e8d83bdd6c0a213dd3d2ea3f38b14145",
- "what": "Якщо відео зависає, Крапка перевіряє інтернет і шукає для нього швидший сервер. Меню, «Без реклами», «Якщо відео гальмує».",
- "sig": "lY9mDcp5TM5ewo6mnmVYFj4FFOYNsnLt7mfXfxbu7pfBL0R/vHuH6NwuzUp5bw/RYlAayEhUxDGwKv8zEgs6bzgThxwhat4nEeTmV44p3zAPKkJm1y8j8Gm5QNLbfgAs86bRWRSbCSHLlJfCCHZ22v5GSMc1vFUBE0UHnI9Ene+AMEMoQo6DB2TrYlOj/EMZVlcOBgktdbj/icmwCH8z8WL6k6MlhhJSnoTxqNFOrh3q7ong0FW/w2mVgZwscvFTwYlzkxlekWLcTE8Di9UxwMnyzyEA9vTser7223+TYPVgkh3EMzEpFWM6XBV+JJ4EaDSbIdOPW1V15Xekw8++7w=="
+ "sha256": "6b520d056d2f208f29e27dad902126b20a09420f3656a02bb9d3acb5ffe05810",
+ "what": "Лагодження відео, що зависає: меню, «Без реклами», «Якщо відео гальмує». Оновлення тепер пишуть причину, якщо щось не вийшло.",
+ "sig": "UlsvTUANCsUPhMV80rdl4IY5dKHuBtecJGZk66rjrugRSMkB/QNAmtp9ETmi0pQUAPRcMccqoWLEDI2w0R+AOwRkTmLQgNJo2ehOjnHsUx4/VnTseTnHPqdIsqdBRB0nW3S1luZqEXVbxAI69R/cRaZ2w7GQXGFhTjU7Q1VPbbOLm7onnDFJJWb9WwIlDIhj8Xm51mM1aLlaX6zh1B+97/3eQdYGncaQcLcVR79pz8Gv9ClJlw6Ad3sXFHluBf1XvEMYtE10kjmPWtYBepAKEny55OQi182qEpJ6t1Itngt/5+1FvloT6TykB+c2u/6Jz8L0PYCbtvaAyMAGv1SHXg=="
 }
