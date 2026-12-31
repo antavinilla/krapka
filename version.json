@@ -1,9 +1,9 @@
 {
- "code": 77,
- "name": "0.77",
- "file": "Krapka_0.77.apk",
+ "code": 78,
+ "name": "0.78",
+ "file": "Krapka_0.78.apk",
  "size": 489184,
- "sha256": "f3a331a0545ca3c739bd9eb2e3903fb8486b69b97511dbbe0ba8ab0d8a7a7387",
- "what": "Перевірка: ця версія прийшла через інтернет.",
- "sig": "BP5R6hTVt405ilBIuN3qpSid6fS/tMsCBYBsJp7eMefeDY4HAHIigvupPmyLuK6bvbZ1fKgfTST5f4bbvFMgd0R20TWlpsnyyIRT8OJdYHK2fZDi6YBMULVGe098n1+AXjZi7MzzyxKC3xVrjWX3hHcOpdsWtWDB6XIpdaDfsM0DTOb41in1zqDAOneUNOWI3do9JgrBu8GtxW2rPBIZtZRKgaCogMr4phh5Y1ATUHaei0xleTXH4ZSGEyW2yDCLNg/igQnusfg8CW5yDi2itwxa1jXefzucZv8E+liArhcJNxOaaYAIx0VcGKFWHxbOn+yGeN3S7ha7WfhDdrb9ug=="
+ "sha256": "1733b71278480f9cb74ab703c31b70ef00d034269973abe374775ad68f0c5a2c",
+ "what": "Нові версії тепер помічаються одразу.",
+ "sig": "XS0h5MP/+jQTchziicazKM1q0yows/UDlkFaKKlC6dbeMwN5eYw1fCQnDEFWev5QGEhJRg+wboL4N2hiuCosDY4BucEFO6kJSP68VYenQYhk0fd4tbvAC8cgc+emJBFbZoJyiHgxcHtcjReowwhHXHKLRPB5jrSz2zuLIwXZdevpXOvUiUjFJ2339jT2zOw/IWWvnvkqIc6NnKUYWUI8aPxY0dqvsIj480gU5T8EiX8YoMiuDKl1flbkLmd4Nqr5nkvHavYpJlJA7Tiafg0oRScakYDTzN6QYVTKXVJQ3JmCkV2K8RwpvboTqEXoV0J2Zw0Zy5pMms3Tr1/bEjgg2Q=="
 }
