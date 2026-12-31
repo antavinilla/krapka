@@ -1,9 +1,9 @@
 {
- "code": 76,
- "name": "0.76",
- "file": "Krapka_0.76.apk",
+ "code": 77,
+ "name": "0.77",
+ "file": "Krapka_0.77.apk",
  "size": 489184,
- "sha256": "dbdae045a15bda7d6a2d8dce3b2475cac598a55cceb62c989ba68dac4e558851",
- "what": "Оновлення більше не застрягають на Xiaomi: якщо тихо не вийшло, відкриється вікно встановлення.",
- "sig": "OvgDxn1PsI0BCwule3we4wJ9ZTzg+6cUoPBLhNI7CfTmGc3rZofxibPjzRgtZSnEfHUIJ7k4LLOKa4Wk1gSO9iRd7wBBlwjmPbN4dy6/1zuZKpsF9nKomLE4RCGOQlNl1WJl9WHAk37GYUfMDdhv2Rg3LL1ArYTuX6yD9DAGltLmhmEJJnSYzkmqoaLukIzzSPfPBEx6tuc1UpWn7RiRqIFtgv1ErPz0aDhcNbSxx4JoodWJs+v4vj3PuksIltTM71qOszv3hTuHkq0sHEIm5jfmZDwGNPau1RZ1Krj+dP2WWxNwOw5ri1YFKwnGBP6KUQWKB927Qx5CmHv38nYJeg=="
+ "sha256": "f3a331a0545ca3c739bd9eb2e3903fb8486b69b97511dbbe0ba8ab0d8a7a7387",
+ "what": "Перевірка: ця версія прийшла через інтернет.",
+ "sig": "BP5R6hTVt405ilBIuN3qpSid6fS/tMsCBYBsJp7eMefeDY4HAHIigvupPmyLuK6bvbZ1fKgfTST5f4bbvFMgd0R20TWlpsnyyIRT8OJdYHK2fZDi6YBMULVGe098n1+AXjZi7MzzyxKC3xVrjWX3hHcOpdsWtWDB6XIpdaDfsM0DTOb41in1zqDAOneUNOWI3do9JgrBu8GtxW2rPBIZtZRKgaCogMr4phh5Y1ATUHaei0xleTXH4ZSGEyW2yDCLNg/igQnusfg8CW5yDi2itwxa1jXefzucZv8E+liArhcJNxOaaYAIx0VcGKFWHxbOn+yGeN3S7ha7WfhDdrb9ug=="
 }
