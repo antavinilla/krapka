@@ -1,9 +1,9 @@
 {
- "code": 71,
- "name": "0.71",
- "file": "Krapka_0.71.apk",
- "size": 480992,
- "sha256": "7fd9ccb478497fdf8fe48b97aa05d39134578029953e25d5869ca168df659940",
- "what": "Захист оновлень.",
- "sig": "VT0r/QDwAhBG4QE9VF8PVZmCghnB+rUOukGZS44WGldRWIcNMQbDlyi2H/uDNeKs8ZpPDMEOJxr6sLj2Fd+49BBEKG2xxG3vRMoAElsEr9RpjASkbNwMHK7nNdROg9E1zIKQc9JfSZ+own14m2LsQg0Qz6DvCs29ACAq8kSkm6qhae5bASDeRXd8VYjd5YsmsQx3yMqpAo8QktG47WpfWVOM3D4kqOlrEKYUHOv0v58JDQ7bTT6XUThar52QuUkhkrk7sg82vj4GX1wm2g/Six4NrXGRQJz2YZ5C5mLbLGI4WhgsoJH+6a2noL1oJuZMXM+GIuQ32S1WaEocMrMnvQ=="
+ "code": 72,
+ "name": "0.72",
+ "file": "Krapka_0.72.apk",
+ "size": 485088,
+ "sha256": "0d8cff26433722754b6a773a56c8067256e9b81992706328037009b6dd94a57c",
+ "what": "Якщо відео зависає, Крапка перевіряє інтернет і шукає для нього швидший сервер. Меню, «Без реклами», «Якщо відео гальмує».",
+ "sig": "BV2QsNHk+m1nmC6fx1FKWHpu7hA8yeP2Mr+tF7aJKUHkktvGcnYWWoMLZ7A3MSXqsrgeoxxJWdRUenmf/7G/NV1E+1stjsIM2NYCxnwfvWbdmvdkN9+3DAyCd1ZabN2T1CDO+ow+y+OR5kMMHtQFFal/KHL8ctAC88+RuGwpFQvk1g6maoQbIxCHohdV1oePkDnuYfyF924eFVfQLkAVuVbVl7VSHu6NRO+lAthNn4E+WkdEvOPR91SpbjJ8GkmULtpcII6y7TPIZZ5X21ABBMF1yh4YWSvl1QEeZ4gBFoK/HZsC2jZuAWaEFZf2bnHkIxLTRLFj9MgmiGbfBiE30A=="
 }
