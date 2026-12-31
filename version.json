@@ -1,9 +1,9 @@
 {
- "code": 79,
- "name": "0.79",
- "file": "Krapka_0.79.apk",
- "size": 493280,
- "sha256": "fe50193978e2ec1be28c40c525e5fb0e8bba4fa53a7b5d38c9cedc70e0557abf",
- "what": "Кнопка повороту екрана в кутку, як на телефоні. Прибирання старих файлів Крапки: меню, «Оновлення».",
- "sig": "OeAOu3+DJzRLSWHbETKDXecA27hPJbBsytJz7d+sasryXUDy+HdOi01ykIs6Rig3Sh1z1v0fZ/tsYuQyk6GrSeVjTjhYtK2ZUGU9gyNWi2CEJnVRiq2Lsb3VGWei277j1x+pXkj3JstvnCCpY/cywUSKR6QwwGiUrg/i2hwmfSH9Vyn8/gvStwxBNhJrBLIKSB2uEOqvlIkDsS8YaUzHmTSVsB7zdwX+w9JOHEbzApPgkJtGCeDt6vO7u6eMB2KkLzX4vZaEtWTN4rCK9xJyLdn3mdnzLwo/jYBEsTZ2kF19gNa16K8mncpd5CueRJRrl1tvaWi10R3+FfZyS2vjPg=="
+ "code": 80,
+ "name": "0.80",
+ "file": "Krapka_0.80.apk",
+ "size": 497376,
+ "sha256": "93f4f294a66cb1c4d716c99d124781c6cdc4f7d2e0c0871e5a53cb572f15b4b8",
+ "what": "Відео лагодиться лише в плеєрі: коли воно вже грало на весь екран і зависло. У каталозі Крапка більше не втручається.",
+ "sig": "fhDrJebL6BzS22fQd/nDJltxIAJvYLYv67Yc4390Sl9+4/7tB9QryREDSQWlNTtN7/vjQm5y80BibQhMhjDYRE/ag/f/cds4VyuWSnDFXXlGDC51IBiXiH0ddWFLgHjhwYGs6II5wyh4d0obt8uhhPr6XkkfMQmwbwIm0DnFmTKXIvA8Mh+1dn87jaYvKvPx5/sH98Jt5BZRXIEk5eFIbCEzNaYTLj8sPJMIMmriRj5W1wBC6ucFTPlzvDLA1mTUDSo+UK4vYXwpTSX8zRsDubYo3laU/vT7ZXyFd36Pqo3VeZslILJJr8SSUZmq+mhEWL3Sa+3K4W0jbODGmxuTpA=="
 }
