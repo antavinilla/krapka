@@ -1,9 +1,9 @@
 {
- "code": 90,
- "name": "0.90",
- "file": "Krapka_0.90.apk",
- "size": 1053323,
- "sha256": "481c4847aeb74ce35c68717844227b5b6baeae9bcd41ae9ab551c65928e5158b",
- "what": "Дві нові теми: «Індиго», яскравий японський синій з хвилями, і «Термінал», бурштиновий екран зі старого майбутнього. У кожної свої звуки",
- "sig": "Tlf3BrzARQ6b2lmUgj4hW7Z8wSTXpivGTz9i+OimKSYiOSK97U2FRARARJRcGESU7ustMTuRVpndtgbbvUTGFMrkDtSi/R/DtfuheLE9vv2KIac5SLZl3+iil15+nSDbwGkONPZlO13blcJ5f1522rTup4LjjPbLmgC2LQdJAVIsUL7sAuXY43tBp9ikoTtm93wCmJE7wyBWmr94JUtMxhaENoCYvgxR/MjpCQwmrUjP3dq9yot4D/TJIWzAIEmmquYbWlGRrUqPzJQG+x+t5A991++S84yCmBCrTWB3dkf6GRmNO92cGwxxFCbbhHBXsuhgA/Kn+UOYgHF+NjAnag=="
+ "code": 91,
+ "name": "0.91",
+ "file": "Krapka_0.91.apk",
+ "size": 1065611,
+ "sha256": "a4edfc12e9a4d53ee2f2db78ee1459bc596977cc900760ab39148d5566d82250",
+ "what": "Нові віджети: повітряна тривога, графік світла YASNO, курс monobank, кубик d6, d20, d100",
+ "sig": "ieF/KC/agrL03Kf9/H8yNcRDbiDBiJSU0TQx+rEU352f/0oEiwe9y2Cs8/gnGolJgx8PzjatxkIxfauReoe7xKhUjsUm2o6qsP+VcSq1tsMDNcr1hA0UByX+0PpBytSJ9ncwHNM4D9wyIlxKKGkxwcr1tP1sgAkFeuALfMT2P0Adhq+pTPj4Zr/LfBEogLcajx1J25rSmTFo/fwOsxeDd2lu5sB40S4MACTVYQl6F6FG0pcaHZ4+Cs1mVgZ41Ek8uWYzhy8+IGXYJTfzjGsoT1/6TH6Fz2NfTBEWn1zeNhJ7La3RpjtSiDOiT0SpWe55dN1c3nBe9/08F7tBeFWL7Q=="
 }
