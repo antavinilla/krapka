@@ -1,9 +1,9 @@
 {
- "code": 91,
- "name": "0.91",
- "file": "Krapka_0.91.apk",
- "size": 1065611,
- "sha256": "a4edfc12e9a4d53ee2f2db78ee1459bc596977cc900760ab39148d5566d82250",
- "what": "Нові віджети: повітряна тривога, графік світла YASNO, курс monobank, кубик d6, d20, d100",
- "sig": "ieF/KC/agrL03Kf9/H8yNcRDbiDBiJSU0TQx+rEU352f/0oEiwe9y2Cs8/gnGolJgx8PzjatxkIxfauReoe7xKhUjsUm2o6qsP+VcSq1tsMDNcr1hA0UByX+0PpBytSJ9ncwHNM4D9wyIlxKKGkxwcr1tP1sgAkFeuALfMT2P0Adhq+pTPj4Zr/LfBEogLcajx1J25rSmTFo/fwOsxeDd2lu5sB40S4MACTVYQl6F6FG0pcaHZ4+Cs1mVgZ41Ek8uWYzhy8+IGXYJTfzjGsoT1/6TH6Fz2NfTBEWn1zeNhJ7La3RpjtSiDOiT0SpWe55dN1c3nBe9/08F7tBeFWL7Q=="
+ "code": 92,
+ "name": "0.92",
+ "file": "Krapka_0.92.apk",
+ "size": 2869522,
+ "sha256": "a31883c2d702a6f818c2fdb9aa0d9505ba979cf477f2e8fd23f0f5e648148fdb",
+ "what": "«Подорож»: десять відомих шляхів на карті з рельєфом та історіями, кнопка на екрані доріжки. Нові звуки блокування, розблокування й повернення додому",
+ "sig": "PjWBS7ia6xz4NLLHs/J5yx5yIVxU3h7tggC20aPfahfuZyyyWYW3x9k7S/jmJxi92D+ZOUtpZjhDbjO03lgk80mrIR2eDdfNgtd/PnsvY6VkGpRVfJBV2TdrHi2tsAQ3A+K/6sVj7J3FG+fOsbtNY3OciSj9EtU2IkS/3ix3TmXN8M9jZh0T6BhrlE5/M8dYVBGxzFc3SP7tLlK9pHAAg9WCEg3GotJrEM4Oq+ia0EUOncNHIT7GnKlSy5+6ngspOkzAZEvl3paiqWu0rqQRYdBx2zHvrD5c2wZxfsTGE3PNcycmE3aNtftS0MB3hevKEoHJlvPmijjVx5FuD2DykQ=="
 }
