@@ -1,9 +1,9 @@
 {
- "code": 89,
- "name": "0.89",
- "file": "Krapka_0.89.apk",
- "size": 966989,
- "sha256": "4caa03b367c69bb8c352ffaceeeb34aa8688230a6cf30ee8118f6f875f079cca",
- "what": "Звуки під кожну тему: блокування, знімок екрана, зарядка, гучність, сповіщення. Плавні переходи: дім після блокування й програм, меню знизу, зміна теми колом",
- "sig": "QUKgn0g7prPCgY2btAHSg56rzYQLTkTy5EWKFWi277pSPqqdmQyCDlvwtRjyU1T+BTqGq97RB/ZgkIBu4kuDcPMDJnM8OtY83R7rbN8M3w9WWJwlfepOZmQE/S4Byf/H5R7B3c8uiVGIA2pe3SFpOUH9gSIvidHGjVrumxD+63xekI5hqHSgPNtnzWqXqp0aQBAs0cGJdN/lRVbPYTqEl7t18XU/O8d2QZm5MhFK7D24wbbM7ek4bLXkhmVfFz/2hVqeLGWCt6r8WYpzMPDt0EKIS61tseCCM2WWwMzLpzRwW9uV6HDXk2tRzc+/2SgTU4WeUVU8JRikTlN1FfYhHg=="
+ "code": 90,
+ "name": "0.90",
+ "file": "Krapka_0.90.apk",
+ "size": 1053323,
+ "sha256": "481c4847aeb74ce35c68717844227b5b6baeae9bcd41ae9ab551c65928e5158b",
+ "what": "Дві нові теми: «Індиго», яскравий японський синій з хвилями, і «Термінал», бурштиновий екран зі старого майбутнього. У кожної свої звуки",
+ "sig": "Tlf3BrzARQ6b2lmUgj4hW7Z8wSTXpivGTz9i+OimKSYiOSK97U2FRARARJRcGESU7ustMTuRVpndtgbbvUTGFMrkDtSi/R/DtfuheLE9vv2KIac5SLZl3+iil15+nSDbwGkONPZlO13blcJ5f1522rTup4LjjPbLmgC2LQdJAVIsUL7sAuXY43tBp9ikoTtm93wCmJE7wyBWmr94JUtMxhaENoCYvgxR/MjpCQwmrUjP3dq9yot4D/TJIWzAIEmmquYbWlGRrUqPzJQG+x+t5A991++S84yCmBCrTWB3dkf6GRmNO92cGwxxFCbbhHBXsuhgA/Kn+UOYgHF+NjAnag=="
 }
