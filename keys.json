@@ -1,9 +1,9 @@
 {
- "code": 1,
- "name": "1.0",
- "file": "Keys_1.0.apk",
- "size": 1021265,
- "sha256": "34fdf3c1d3c17be78106e3812f784653721401dd1cb4dfbb1888fe88059728fe",
- "what": "Перша версія.",
- "sig": "rBHBe45dLnZ+QIUb4CoQ4hfFGvDmSd5kRZ0YlfprJelVdBvYv9lDH/vWV6Hs1OAolShjT4Jld+9nmeORXHRybKfYFAAu/0qh1GwGxki8FXLLtRgLKagKLcF8wHCVrrEVGxhJRk1CXzQuUoG30z/WSdZM+sz72d9IlMmpYR02woGj76A/kCvXRMC8dbFBUOpS4tl1Jjwm5evnz+sH6eYi/uDb5iRQV1UhLRFCxXgVenUDfxM+D3wHHKKKeDY5kCAkSdOG6Ywjcq6pnVFSk925wcCIHbzsd4SieNmQ2S4Wk2vCSYnNA69Grm+ten1Gz0+xljtlo04hGbVECKrZRqfXrA=="
+ "code": 2,
+ "name": "1.1",
+ "file": "Keys_1.1.apk",
+ "size": 1029457,
+ "sha256": "77021aef66f6435b73d7b914d8808317ddf414b74b0c65caca9b3d63a9b65e1a",
+ "what": "Набір рухом по літерах, пам'ять скопійованого, голосовий ввід.",
+ "sig": "BCYtthA2hol84Az2gSladvlYbhWJ62CV7tm1dhHe3Hthe7RNCaXD63EbpP6G/XErGJFfNSJybJJWmRfF5P3IHHLw4I1WfsbtMU4VD7VQB7QEcHGvkYPL4auycUS2JkCV4y5bP2i/kF3lowFUUvbKwkzGVmzklCtXsx0EXqNU6a9j2Onzo8QFuKP+n3hYVv027QxWslrldn+fN4vJSadCYccIqAjc8XBhhyrm0o09RSCQA3NwlmV4ScpCkAeTbHKWFygZ3J0czn7x+c7zBkmnSvvPAlnvxM8NJfBS+WBh9LKpWRbzRu8wMawr+Hjvwm2+8mXcJBARHQCd5fXULEMpJw=="
 }
