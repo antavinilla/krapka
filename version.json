@@ -1,9 +1,9 @@
 {
- "code": 84,
- "name": "0.84",
- "file": "Krapka_0.84.apk",
- "size": 505568,
- "sha256": "8d7863d10e46a36fb403d77ff1fd131b6b4537c9e6cff092103fd8b2628f46dc",
- "what": "Виправлено падіння. І якщо Крапка колись знову впаде, відкриється простий екран, з якого її можна оновити.",
- "sig": "DttopVkF8a6d57UjQoCvII4WiKLeSlWyD6vpGwSi9lK2/owy3NnOQ6jGwGyenxYzrlDhheWwLO1BRytYOn2/3bMKkBYQjMjdasyjwuV+bzWOEtkkMTxzBOo3Mv2Um9537LjWrhuKiUGAex6aDeAI/MKI4nOVs1wE+v+HzKpJFZ0eIckFIBwsM29QUObBWP2eja+VhM29ITf9+LhILFTmNaUuB0Kl+2VFMt3hvdzRkZOSQtsy4+ULYQ/ljC728rOacthjwq5cDJpXLS4AJ+1PYIdpj6sH8+DYjnfpUM1jHhWePIbkDGOrvNIRmNuCLMtL1G1Y5X1l6JYWmsnYVlrdEg=="
+ "code": 85,
+ "name": "0.85",
+ "file": "Krapka_0.85.apk",
+ "size": 509664,
+ "sha256": "592a997d8f3ae113b3aec936fb7bf3222bb30879578ed4d94a0e0691a017813f",
+ "what": "Свої іконки в темах для всіх програм зі списку, без повторів.",
+ "sig": "ieFR1PYcsZOydIBut96yMAe8W0TI6dqDPtKZdkgKtq5/48dtC/RjMSTWBjRrdL+SYhzeixyMg9LuAZxhlttbNegTadXvFiR9R7x8k8G5wmzghEMVNUzeAtTlLwx+39XNGehnoEOn1XFEBcs1uwVM9hX6WzCpSzkmrQQFt5DzhdtroIxfRZjwbRssLdIsxiTDPz49waK7VOaJa5mZ+3f0clxjNwY11PAT8yiWoYFOCknfBddKtBycXRVrhP19+OjP4U1FYqSx6erpg0fufsi/rmmSOAUOFm+BzJA2rKWP8HkKWyN/K2kIxFn4nMTvh44WodXQMvTA1DcP2QZINoTvog=="
 }
