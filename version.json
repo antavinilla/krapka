@@ -1,9 +1,9 @@
 {
- "code": 82,
- "name": "0.82",
- "file": "Krapka_0.82.apk",
+ "code": 83,
+ "name": "0.83",
+ "file": "Krapka_0.83.apk",
  "size": 501472,
- "sha256": "38d4e80ab4394ba4c9a31b3e4a92f7af5a409de5e26e3d0a9dd4fdadbc09d620",
- "what": "Своя клавіатура в темі Крапки: меню, «Клавіатура». Працює без інтернету і вчиться твоїх слів.",
- "sig": "Pixev3RhvVs+/EWH+iWcFhJ4gz/m6G/Ymoe/drwLNINcdWGO0cGaLvrZ8qZ+eqiRKHu8ICrJ3UvxYuUXZ0UQWwh4EP44RnxMBTuhz3izI0MIXTU8ZtMVYSX+FbiVdhD5jppnG/671WkMNGnYvwjWNcZ3pJ74uZb8bqp1DsXz2c8WoKMzRWbJCvpduJpY0idplzaQgWXkYtXFrCSwaWNHTth/JL2JxFaaOLw7BTMXcD1/jeotKj3feLBx0QzpyPX0mMJfGOWu2oZWNuwHqv+1KGMn7R768gadiO5o5rK0vIe/xzJ6CzfgoqkpzhAbU9Q0XSUktFwizm1DOpJSMgmHaw=="
+ "sha256": "17e2fb2857450c2b161fabdfaf7131c8718532b21c1454b076bcbe9e3577ca28",
+ "what": "Програми без своєї іконки в темі тепер отримують її з оригінальної: неон, метал або латунь.",
+ "sig": "XRXwkkmoaQohiVRSx352IIdbyAyz2sGuSrv0dHDXLjA0tIDa7ETBuPPSaMwY00NsYHlxVG5xnqkQkUW9Lj0mkQUA9Ua1z2TxYulj0SZmuy8IBe1t1bmGte+CDZf2FlLK1Y2XKw7vQXZfdKe9JkWstH9fDVDBMgKXgXQOE1EOlyBMzfMZIHw1KEQ9ffnVdBBOXMBtFx9BpqD3iLgicpcfhuJc3pI9Ex76KpM3tHxwASTEY3fHW441dDpxrgA71yu765NaQJvJYRdLd0X/YF/puaeBxB4PGdAKOkPLSVHTaGsaBcHxIKT9x8hLJ8eLlf0C2W9PNGvlGYdwspUkMCHb/g=="
 }
