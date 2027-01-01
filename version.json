@@ -1,9 +1,9 @@
 {
- "code": 81,
- "name": "0.81",
- "file": "Krapka_0.81.apk",
- "size": 497376,
- "sha256": "e1372bfd42d08510d5cce7ad229933c66003bfdabf72ad0e587829d51cb32ae1",
- "what": "Крапка рідше дивиться на екран і менше навантажує планшет. Скільки забирає, видно в меню: «Без реклами», «Перевірити».",
- "sig": "P0MsbAabDzAJWO0Cgc8KAh2czWNylrnVnFCSgHVxNmrSzBRW5+ZmkoVLTKeV6U3zNztOk5LmOatVkWsfv0qZ9AMSYic8YfwZvsUDRTd/oZwFIFrOxfvFBcA4mJ4vHK3SUQ6d9/J1ZdxdLwyztChHZAZtHuolXxt7mBPJet5iMMM9BThSQvuSGMDylOp1zULdobbOR4EI98/83QIIaUWyjdSysyOL1UbC9Kk31SWrqAuaDNZUzLqJcuUyT+t3Y/PtTwwKwMfL+gm5eeEJ8Ecn2Fnh0321pX6QffoI43aBYHMX4IusCp0ADJbxHsAs5ToEn2KNV1zL6FZ22hcePleZiw=="
+ "code": 82,
+ "name": "0.82",
+ "file": "Krapka_0.82.apk",
+ "size": 501472,
+ "sha256": "38d4e80ab4394ba4c9a31b3e4a92f7af5a409de5e26e3d0a9dd4fdadbc09d620",
+ "what": "Своя клавіатура в темі Крапки: меню, «Клавіатура». Працює без інтернету і вчиться твоїх слів.",
+ "sig": "Pixev3RhvVs+/EWH+iWcFhJ4gz/m6G/Ymoe/drwLNINcdWGO0cGaLvrZ8qZ+eqiRKHu8ICrJ3UvxYuUXZ0UQWwh4EP44RnxMBTuhz3izI0MIXTU8ZtMVYSX+FbiVdhD5jppnG/671WkMNGnYvwjWNcZ3pJ74uZb8bqp1DsXz2c8WoKMzRWbJCvpduJpY0idplzaQgWXkYtXFrCSwaWNHTth/JL2JxFaaOLw7BTMXcD1/jeotKj3feLBx0QzpyPX0mMJfGOWu2oZWNuwHqv+1KGMn7R768gadiO5o5rK0vIe/xzJ6CzfgoqkpzhAbU9Q0XSUktFwizm1DOpJSMgmHaw=="
 }
