@@ -1,9 +1,9 @@
 {
- "code": 100,
- "name": "1.0",
- "file": "Krapka_1.0.apk",
- "size": 2992863,
- "sha256": "9cc868cdabe550acbc79870cf03a5b1cdad1d4151ce7e89b7eb4b30a27113f52",
- "what": "Лампа: набагато більше програм на справжніх ефектах і палітрах WLED — поєднання кольорів (пастель, льодяники, помаранч-бірюза, малина-мʼята), природа, небо, і більше звукових. Анімацію рахує сама лампа.",
- "sig": "XIWf3DPGYlZiRTOtyFSV0+HkDPnqVU5OHIfhyHTiNo2VZdrJItVKOtPJUrWvEpLab40i/h5RXX+QCuQsg+8EjFGnXJBoFixWFGiYspnhLK3W55STBxOZ99lc55wIIOwYgRrEC+rbxUHx/bbKYiKp6cqaG1dcnK/8Dp0Y9dphVu0yUmGILioJpKXW2w4Jtoo5173TtIJgiqU4Vh6QCj0GnvBmX/cwisyfRvNbxeYnddcR7PX63CK7821pDJjX8g98SWeLsSzI8n+H1EbmWX11xfLiIBBpoqSn8JPVzUF0IP7TRyJMJKx2TZuIfElvutRSVZaEBssZJKZ6A6LMUecqLA=="
+ "code": 101,
+ "name": "1.1",
+ "file": "Krapka_1.1.apk",
+ "size": 2996959,
+ "sha256": "ef515c1f60ae3991bfd6a3bdcb52f87d76d4c7b9dd5c1b267ce99118251c6453",
+ "what": "Лампа: колесо вибору кольору і збереження улюблених (торкнутись — застосувати, + зберегти, утримати — прибрати). «Під Spotify» тепер просить доступ до сповіщень, без нього воно не бачило трек. Звуки «Кіберпанку» перероблено через Magnific у стилі інтерфейсу гри.",
+ "sig": "aYW3NdRTUjSiWdlPYNHaH/XR39QEyp3eG8NwkPC8S4iZ7ZYLDbb9O5TI5dDebvK/5FViaZwgOjMmXNqAbB4umuk3U/XyOZezwaTFT9DRRoxAn34GU0d9vW2/y5A+3amq5Gt2XmfCxFVhoQZbyzYgXGmUYYE3Z7sAam88GYae571FB6arp71bIp05oLSavZRhNpotyZmzUYFBVhbgryU9r88+lQVhyTHVw3zHNnYEqzhJW/C7nAmooNt9+4Q6VRDdFblzC/tLSqB2N06RraRc7lA4hBQDQ52yY2K08k++QGEV7xvNOcjlzJ1thNZJ1HWBJd+gc6iEZYR+xWZN2oXdBw=="
 }
