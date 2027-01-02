@@ -1,9 +1,9 @@
 {
- "code": 102,
- "name": "1.2",
- "file": "Krapka_1.2.apk",
- "size": 2992863,
- "sha256": "fbc5be293b131351de953aead25e72975ef92c5d8c3e60113af6337f1429fc70",
- "what": "Лампа: програми тепер завжди звіряють ефект зі списком лампи, тож не падають на суцільний колір без анімації. Віджет показує статус підключення на всіх розмірах і швидше перепідключається.",
- "sig": "kbBBagOIj3Gyq7wjrZ1nlX3xpJBJoOhhmm5ccXujFpeb8RKBWw/LjQa7LKWMew0BQ//HwHeseVUjR5/SbMpp1576p1amQiq2szlru2dPUH5uDcUw3fpJ2M/BXXOzXh0MZLVFRUv51lf2osJvUxavskjtsSzbr2WTAUYCn93SVCzFdywfaU3cbioedh218f6YRL9ctFIiOnCgWLdGPRSTeo2M/NLgSTYSTlHjITv9Fzqr+3r+G+6TjM6+Y9vuKQWGjZeI0VH+sKynbNWEJ8VjouRpL/s77t9edVImp15rTdxSWEJJSeigcKZYhHlxrHTMUgn3+1fBYjEfChKrLT33oQ=="
+ "code": 103,
+ "name": "1.3",
+ "file": "Krapka_1.3.apk",
+ "size": 2996959,
+ "sha256": "996e8b8370433140c45b4e6358d56195da2b9f9f5deef51f403368463931fbff",
+ "what": "Лампа: повернув довший таймаут зв'язку з повтором (лампа в режимі сну по Wi-Fi не встигала відповісти за короткий), і тепер під «не відповідає» видно причину — щоб було ясно, що саме не так.",
+ "sig": "RpZ1j16F9i25wt9F70XG94ZUhNv24HzUQ50xFaLbbr/gaXPnK02EcQvDdX4OnbyYOFTbws9YtkDJUP/0o5B8l7gMTrSKRwRKWfsdzAarrBSVSr+99P5VIOpHX1ZCY0n3aLdNPGUIaPZ9EN3XanjxsYpbE//ItoNupMCkhV7X41gtdlxaRFcq+XcGRvg7kTHFZ+vDuAPPAw9sws0Dqj6i0+s5KF0xUCjsx5zK2kioIyDWURVY8PHE6ySu/4q8pvtdeH/VMmfx570hOdqKrdTVZEBQ9zKJhATaBtGQyHu7PjJXgEMpe2g49erVXKQB4TZwtF/scJ5Vkq4DOMeg1HNLLQ=="
 }
