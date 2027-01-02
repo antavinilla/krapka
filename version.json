@@ -1,9 +1,9 @@
 {
- "code": 103,
- "name": "1.3",
- "file": "Krapka_1.3.apk",
+ "code": 104,
+ "name": "1.4",
+ "file": "Krapka_1.4.apk",
  "size": 2996959,
- "sha256": "996e8b8370433140c45b4e6358d56195da2b9f9f5deef51f403368463931fbff",
- "what": "Лампа: повернув довший таймаут зв'язку з повтором (лампа в режимі сну по Wi-Fi не встигала відповісти за короткий), і тепер під «не відповідає» видно причину — щоб було ясно, що саме не так.",
- "sig": "RpZ1j16F9i25wt9F70XG94ZUhNv24HzUQ50xFaLbbr/gaXPnK02EcQvDdX4OnbyYOFTbws9YtkDJUP/0o5B8l7gMTrSKRwRKWfsdzAarrBSVSr+99P5VIOpHX1ZCY0n3aLdNPGUIaPZ9EN3XanjxsYpbE//ItoNupMCkhV7X41gtdlxaRFcq+XcGRvg7kTHFZ+vDuAPPAw9sws0Dqj6i0+s5KF0xUCjsx5zK2kioIyDWURVY8PHE6ySu/4q8pvtdeH/VMmfx570hOdqKrdTVZEBQ9zKJhATaBtGQyHu7PjJXgEMpe2g49erVXKQB4TZwtF/scJ5Vkq4DOMeg1HNLLQ=="
+ "sha256": "6073eb00aadb5c484f5a5083670b93ef36446e874bcc72976cccbb83651433b4",
+ "what": "Лампа — справжнє виправлення: WLED не можна слати паралельні запити, а Крапка опитувала лампу й слала команди одночасно, тому частина команд губилась. Тепер усе йде одним послідовним каналом, як вимагає WLED.",
+ "sig": "N34UJ8IlfD8zl4+YFElUQeeJtG/HFYGyZQQwvpGiZPQ5uZ9Gi6YykWRGmSiDd5xg35G4QhvYAgQsmXsxtUR+5qcyIvW3fFejBIN5AqPVUpglACiuKQ0mylt9b0ZDK/F/GTSbhW4G31812QIXaF27eECOZ5G17l3QVSMyGMcdg4i+EsRqOIr+0/EiaFvjN2xpKEtXzD3wtJTXBB7xDQv0IL0DsP+9Cyb4UQ1Ea54nR7lv7X+2xqd7jDxq66VEq1qMp38QvE52oeGz5dKj0xhb6XiJSDFKHImT2gPLvycFO0NZO/L+EqprY4uOD6c3t74eC/92iwlV3hgeWPdlbFeoIQ=="
 }
