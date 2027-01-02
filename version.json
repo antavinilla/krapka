@@ -1,9 +1,9 @@
 {
- "code": 101,
- "name": "1.1",
- "file": "Krapka_1.1.apk",
- "size": 2996959,
- "sha256": "ef515c1f60ae3991bfd6a3bdcb52f87d76d4c7b9dd5c1b267ce99118251c6453",
- "what": "Лампа: колесо вибору кольору і збереження улюблених (торкнутись — застосувати, + зберегти, утримати — прибрати). «Під Spotify» тепер просить доступ до сповіщень, без нього воно не бачило трек. Звуки «Кіберпанку» перероблено через Magnific у стилі інтерфейсу гри.",
- "sig": "aYW3NdRTUjSiWdlPYNHaH/XR39QEyp3eG8NwkPC8S4iZ7ZYLDbb9O5TI5dDebvK/5FViaZwgOjMmXNqAbB4umuk3U/XyOZezwaTFT9DRRoxAn34GU0d9vW2/y5A+3amq5Gt2XmfCxFVhoQZbyzYgXGmUYYE3Z7sAam88GYae571FB6arp71bIp05oLSavZRhNpotyZmzUYFBVhbgryU9r88+lQVhyTHVw3zHNnYEqzhJW/C7nAmooNt9+4Q6VRDdFblzC/tLSqB2N06RraRc7lA4hBQDQ52yY2K08k++QGEV7xvNOcjlzJ1thNZJ1HWBJd+gc6iEZYR+xWZN2oXdBw=="
+ "code": 102,
+ "name": "1.2",
+ "file": "Krapka_1.2.apk",
+ "size": 2992863,
+ "sha256": "fbc5be293b131351de953aead25e72975ef92c5d8c3e60113af6337f1429fc70",
+ "what": "Лампа: програми тепер завжди звіряють ефект зі списком лампи, тож не падають на суцільний колір без анімації. Віджет показує статус підключення на всіх розмірах і швидше перепідключається.",
+ "sig": "kbBBagOIj3Gyq7wjrZ1nlX3xpJBJoOhhmm5ccXujFpeb8RKBWw/LjQa7LKWMew0BQ//HwHeseVUjR5/SbMpp1576p1amQiq2szlru2dPUH5uDcUw3fpJ2M/BXXOzXh0MZLVFRUv51lf2osJvUxavskjtsSzbr2WTAUYCn93SVCzFdywfaU3cbioedh218f6YRL9ctFIiOnCgWLdGPRSTeo2M/NLgSTYSTlHjITv9Fzqr+3r+G+6TjM6+Y9vuKQWGjZeI0VH+sKynbNWEJ8VjouRpL/s77t9edVImp15rTdxSWEJJSeigcKZYhHlxrHTMUgn3+1fBYjEfChKrLT33oQ=="
 }
