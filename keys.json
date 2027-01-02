@@ -1,9 +1,9 @@
 {
- "code": 3,
- "name": "1.2",
- "file": "Keys_1.2.apk",
- "size": 1230664,
- "sha256": "ce6b612245a92b1784327d939c72f113e7f623b5786784f84d8f28c6f6a8c185",
- "what": "Теми «Індиго» і «Термінал», а в «Північ» клавіші з пергаменту й заліза",
- "sig": "oHh9uAtjqzwNxJBBNtlsHY3qm9rp928zATdo46Ug7JEz/DJZTzNrQDlTG2yzwUI9SXK4T4CLbGTGJivUKbLAHX6GCyRVqTkqAXEx3/ysQRL2N67Ony5t94dyHWoWUlQNKCTC/4NTtPDnD5WkQjMwEDWXV31cOgR9gMg2+go7dA4d4y51Vu+YrlRyIsQhcK1kCP5b+GeIj4LUMi2FkchlWho6kNbCC4AE3j+nievFI7aFzYUwmcnRpF7SVbq1Z2vtSQyBiTYDhuNAAsY5FREMK7Wi0DrYokK+Oxr71IddsZVa7r7l4UYDGVf7PlxwRt5CqZdVwu/beZyRUST83vV7mA=="
+ "code": 4,
+ "name": "1.3",
+ "file": "Keys_1.3.apk",
+ "size": 1312834,
+ "sha256": "db3501c652777ce0b4c78df73ce6a2a6473e1c494d0352e7e7569e5177873ca0",
+ "what": "Індиго: паперові клавіші для літер, фарбована тканина для решти.",
+ "sig": "alMUlckEcjZC3xAMYBC8N8F2f1ylCn1XRDBgzPQpmuW+qsVn7uabaSZSKHRtBSII9w249ikwj2HtZkcJlPGV3Vv7MjTSPZR3O+CLp5bMGvT65upnsxy7P3HvnuyJcXw4mgR6WdKag4mPj6ecbCHFjzKfSjbwSPuz6ZbPr7TM1Zk7c8zlnJBzw9Wdq8IoxWUIAc/d/oStXlvMmESKoBVuUguvU3iWuG+KiMjrsXwLCcO5x8Q/x9dDU5+Q9RRQ2k8A7NzcAt4V/f78Lml5LAgg0Sw2p2FItCuNshZTpbUdNl2CjV/MPQ2SFQ+BfXDpRMVdN1+j1SAUDwTMCT0+GcQHpw=="
 }
