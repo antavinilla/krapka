@@ -1,9 +1,9 @@
 {
- "code": 98,
- "name": "0.98",
- "file": "Krapka_0.98.apk",
+ "code": 99,
+ "name": "0.99",
+ "file": "Krapka_0.99.apk",
  "size": 2992863,
- "sha256": "db256fe7a786ab5653b5636a5a1750a13d4e149e71c1596800e6013e3715e46e",
- "what": "Екран блокування: маленька кнопка стендбаю в кутку — екран не гасне, а за кілька секунд спокою тьмяніє, як нічний годинник; дотик повертає яскравість.",
- "sig": "NVVgY8dZrXgBCaTzbQCGtEwNHErf9vCEMYn9MsTwke6uAhJjk3A+Vr3Qezz653S6jlhIrq0gzZuorItco79Dh4yZAIDgJJC/+bLs9vx5H4e7gmmgc2er27sA3uDNr23gJQug959b3GFA6j7iWxtYQdp/5k55p5xhkF07yAYQL9M5cXPe+3lnvGp5z7ni0Wj9lA7rnHJ7t5U4NYHJRJZrRQokLtERhg1CKlSZm3Q8s5reeaaq1DScpJznacEqCuWSlYlqsrDsSPBqUUvbplwJJ4HimSQlopMWuNJ43ga6W8E58vh5G8DGLMOM4fuhHlPw+ZKWlBJ3IWdzM8XrrGaBLQ=="
+ "sha256": "40c3b5af371ef8b4e300e57e30fc8fa0c9ccb5ce976548a157c4034e3a884e45",
+ "what": "Лампа: прибрано затримку команд (окремий канал, без Nagle, швидший перший показ), ширше вікно звʼязку — менше хибного «не відповідає» й видно колір.",
+ "sig": "mTj+sbRS9ub/3RvyD8SYsiWrQRDrQBFg7oBiLKBhkU0fNum3+lixyBK/qB62vphE6s1hukzXWVK8G5vlFvmLOhj63uRgBEWIlAlxaaNUAGm0ntrmHOL4EfnyX4CdJgSar4VsPqD8PdKAv4cdc+MsoSrd/uJi30ydLOmDNaHTJY2fXHix/8guTwwe7sBle3pxXLfameHIMP+iBMztG0zKkOmphp9OkXfjlhKF6wqhpO1QYxqxFARqy2GTVivX/Yuk+96hpv1qvgzSjTEozCWp9aONpDx25jBATJV4ZOzyrseYq6M3iKJqkAeihFEb+1vzk5ZOPDVIY3Tv4fFLvS7SEQ=="
 }
