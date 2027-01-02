@@ -1,9 +1,9 @@
 {
- "code": 99,
- "name": "0.99",
- "file": "Krapka_0.99.apk",
+ "code": 100,
+ "name": "1.0",
+ "file": "Krapka_1.0.apk",
  "size": 2992863,
- "sha256": "40c3b5af371ef8b4e300e57e30fc8fa0c9ccb5ce976548a157c4034e3a884e45",
- "what": "Лампа: прибрано затримку команд (окремий канал, без Nagle, швидший перший показ), ширше вікно звʼязку — менше хибного «не відповідає» й видно колір.",
- "sig": "mTj+sbRS9ub/3RvyD8SYsiWrQRDrQBFg7oBiLKBhkU0fNum3+lixyBK/qB62vphE6s1hukzXWVK8G5vlFvmLOhj63uRgBEWIlAlxaaNUAGm0ntrmHOL4EfnyX4CdJgSar4VsPqD8PdKAv4cdc+MsoSrd/uJi30ydLOmDNaHTJY2fXHix/8guTwwe7sBle3pxXLfameHIMP+iBMztG0zKkOmphp9OkXfjlhKF6wqhpO1QYxqxFARqy2GTVivX/Yuk+96hpv1qvgzSjTEozCWp9aONpDx25jBATJV4ZOzyrseYq6M3iKJqkAeihFEb+1vzk5ZOPDVIY3Tv4fFLvS7SEQ=="
+ "sha256": "9cc868cdabe550acbc79870cf03a5b1cdad1d4151ce7e89b7eb4b30a27113f52",
+ "what": "Лампа: набагато більше програм на справжніх ефектах і палітрах WLED — поєднання кольорів (пастель, льодяники, помаранч-бірюза, малина-мʼята), природа, небо, і більше звукових. Анімацію рахує сама лампа.",
+ "sig": "XIWf3DPGYlZiRTOtyFSV0+HkDPnqVU5OHIfhyHTiNo2VZdrJItVKOtPJUrWvEpLab40i/h5RXX+QCuQsg+8EjFGnXJBoFixWFGiYspnhLK3W55STBxOZ99lc55wIIOwYgRrEC+rbxUHx/bbKYiKp6cqaG1dcnK/8Dp0Y9dphVu0yUmGILioJpKXW2w4Jtoo5173TtIJgiqU4Vh6QCj0GnvBmX/cwisyfRvNbxeYnddcR7PX63CK7821pDJjX8g98SWeLsSzI8n+H1EbmWX11xfLiIBBpoqSn8JPVzUF0IP7TRyJMJKx2TZuIfElvutRSVZaEBssZJKZ6A6LMUecqLA=="
 }
