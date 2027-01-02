@@ -1,9 +1,9 @@
 {
- "code": 104,
- "name": "1.4",
- "file": "Krapka_1.4.apk",
+ "code": 105,
+ "name": "1.5",
+ "file": "Krapka_1.5.apk",
  "size": 2996959,
- "sha256": "6073eb00aadb5c484f5a5083670b93ef36446e874bcc72976cccbb83651433b4",
- "what": "Лампа — справжнє виправлення: WLED не можна слати паралельні запити, а Крапка опитувала лампу й слала команди одночасно, тому частина команд губилась. Тепер усе йде одним послідовним каналом, як вимагає WLED.",
- "sig": "N34UJ8IlfD8zl4+YFElUQeeJtG/HFYGyZQQwvpGiZPQ5uZ9Gi6YykWRGmSiDd5xg35G4QhvYAgQsmXsxtUR+5qcyIvW3fFejBIN5AqPVUpglACiuKQ0mylt9b0ZDK/F/GTSbhW4G31812QIXaF27eECOZ5G17l3QVSMyGMcdg4i+EsRqOIr+0/EiaFvjN2xpKEtXzD3wtJTXBB7xDQv0IL0DsP+9Cyb4UQ1Ea54nR7lv7X+2xqd7jDxq66VEq1qMp38QvE52oeGz5dKj0xhb6XiJSDFKHImT2gPLvycFO0NZO/L+EqprY4uOD6c3t74eC/92iwlV3hgeWPdlbFeoIQ=="
+ "sha256": "d2df60cbf90a2502eb556c61c2b859117c0fbe24f8f500cf9b8d61818b70c6c0",
+ "what": "Лампа: різко зменшив опитування — прибрав частий живий перегляд кольору й рідше перевіряю стан. Лампа має мало Wi-Fi-зʼєднань, і часте опитування їх вичерпувало, звідси таймаути. Тепер звʼязок ощадливий, як у WLED+.",
+ "sig": "C10JkKP4itFHMgx69dm2siDNNcKHRmOeMxXcqdzbDfZDs9zocYXBGHFVpMtfPRg/1/PE5/ODKSG0TR0QUEZY1w20YzwGmnpf30kDGq1hoN/kqNP2gTx3Z/m3WfKrgx0Q76oAGVm+KF7RWM5XUj1UKF7G5VBFGVoRrNwlticADUAtRat/gFsmymtdiub3dggkMJkUyWbzfIp6xfUHnmmUSikvBbKWuDy7yzEKSnfdDJ2t7E8kLNYjjrg+T/wYoAepcadbgGSQpspXK4JQhcxv+cUIjkyFuay+0SU0hw7tQwTCrMdo5ZpXr14Sye5ZFFmuk633uBFBPENckkvtErXKcg=="
 }
